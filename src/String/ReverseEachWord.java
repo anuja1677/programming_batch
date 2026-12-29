@@ -1,4 +1,4 @@
-package Array;
+package String;
 
 public class ReverseEachWord {
 	public static void main(String args[]) {
